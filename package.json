@@ -1,0 +1,22 @@
+{
+  "name": "harmony-climate",
+  "version": "1.0.0",
+  "description": "E-commerce site for air conditioning units and climate systems",
+  "type": "module",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000"
+  },
+  "keywords": [
+    "e-commerce",
+    "air-conditioning",
+    "climate-systems",
+    "ukraine",
+    "harmonyClimate"
+  ],
+  "author": "Harmony Climate Team",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.0.0"
+  }
+}

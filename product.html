@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <title>Картка товару — Harmony Climate</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/product.css" />
+</head>
+<body>
+
+<div class="mobile-header">
+  <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Відкрити меню">☰</button>
+  <a href="index.html" class="mobile-brand">Harmony Climate</a>
+</div>
+
+<aside class="sidebar">
+  <img src="логотип Harmony Climate.png" alt="Harmony Climate" class="sidebar-logo">
+  <nav>
+    <a href="index.html">Головна</a>
+    <a href="catalog.html" class="active">Каталог</a>
+    <a href="services.html">Послуги</a>
+    <a href="sertifecat.html">Сертифікати</a>
+    <a href="cart.html" class="cart-link">Кошик <span id="cartBadge" class="cart-badge">0</span></a>
+    <a href="checkout.html">Оформлення</a>
+  </nav>
+  <div class="admin-link">
+    <a href="admin/admin-login.html">⚙️ Адміністрація</a>
+  </div>
+</aside>
+
+<main class="main">
+  <nav class="breadcrumbs" aria-label="breadcrumb">
+    <a href="index.html">Головна</a>
+    <span>/</span>
+    <a href="catalog.html">Каталог</a>
+    <span>/</span>
+    <span id="productBreadcrumbName" class="current">Товар</span>
+  </nav>
+
+  <section id="productPage" class="product-page hidden">
+    <div class="product-layout">
+      <div class="product-gallery">
+        <div class="product-main-wrap">
+          <img id="productMainImage" src="" alt="Товар" class="product-main-image" loading="eager">
+          <div id="productImageBadges" class="gallery-badges"></div>
+          <button id="galleryPrevBtn" class="gallery-nav prev" type="button" aria-label="Попереднє фото">‹</button>
+          <button id="galleryNextBtn" class="gallery-nav next" type="button" aria-label="Наступне фото">›</button>
+          <button id="galleryZoomBtn" class="gallery-zoom-btn" type="button" aria-label="Відкрити фото на весь екран">🔍</button>
+        </div>
+        <div class="gallery-hint">Натисніть на фото для збільшення. На мобільному можна свайпати.</div>
+        <div id="productThumbs" class="product-thumbs"></div>
+      </div>
+
+      <div class="product-info-panel">
+        <h1 id="productName"></h1>
+        <div id="productRating" class="modal-rating"></div>
+        <p id="productDescription" class="modal-description"></p>
+
+        <div id="modelSection" class="variant-section" style="display:none;">
+          <span class="variant-label">Оберіть модель серії:</span>
+          <div id="modelButtons" class="variant-buttons"></div>
+        </div>
+
+        <div class="modal-specs">
+          <div class="spec-item"><span class="spec-label">Площа:</span><span id="specArea"></span></div>
+          <div class="spec-item"><span class="spec-label">Wi-Fi:</span><span id="specWifi"></span></div>
+          <div class="spec-item"><span class="spec-label">Колір:</span><span id="specColor"></span></div>
+          <div class="spec-item"><span class="spec-label">Потужність:</span><span id="specPower"></span></div>
+          <div class="spec-item"><span class="spec-label">Рівень шуму:</span><span id="specNoise"></span></div>
+          <div class="spec-item"><span class="spec-label">Гарантія:</span><span id="specWarranty"></span></div>
+          <div class="spec-item"><span class="spec-label">Доставка:</span><span id="specDelivery"></span></div>
+        </div>
+
+        <div class="modal-price">
+          <span class="price-label">Ціна:</span>
+          <span id="specPrice" class="price-value"></span>
+        </div>
+
+        <div id="selectHint" class="variant-help"></div>
+
+        <div class="product-actions">
+          <button id="addToCartBtn" class="add-to-cart-btn">Додати в кошик</button>
+          <a href="catalog.html" class="hero-btn" style="text-align:center; text-decoration:none;">Назад в каталог</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="productNotFound" class="hidden" style="padding:40px; text-align:center;">
+    <h2>Товар не знайдено</h2>
+    <p class="muted">Можливо, товар було видалено або посилання некоректне.</p>
+    <a href="catalog.html" class="hero-btn">Перейти в каталог</a>
+  </section>
+
+  <div id="productImageLightbox" class="image-lightbox hidden" role="dialog" aria-hidden="true">
+    <button id="lightboxCloseBtn" class="lightbox-close" type="button" aria-label="Закрити">×</button>
+    <button id="lightboxPrevBtn" class="lightbox-nav prev" type="button" aria-label="Попереднє фото">‹</button>
+    <img id="lightboxImage" src="" alt="Перегляд фото товару" class="lightbox-image">
+    <button id="lightboxNextBtn" class="lightbox-nav next" type="button" aria-label="Наступне фото">›</button>
+    <div id="lightboxCounter" class="lightbox-counter"></div>
+  </div>
+</main>
+
+<script src="js/data.js" defer></script>
+<script src="js/features.js" defer></script>
+<script src="js/product.js" defer></script>
+</body>
+</html>
